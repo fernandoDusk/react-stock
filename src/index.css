@@ -109,14 +109,11 @@ th, td {
   color: #2c2c2d;
   cursor: pointer;
   display: inline-block;
+  margin: 0.25rem;
   font-size: 1rem;
   padding: .5em 1em;
   text-decoration: none;
   transition: .2s;
-}
-
-.button + .button {
-  margin-left: .75rem;
 }
 
 .button:hover {

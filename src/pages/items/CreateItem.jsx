@@ -1,4 +1,4 @@
-import ItemForm from "../../components/ItemsForm";
+import ItemForm from "../../components/ItemForm";
 
 export default function CreateItem() {
   return (
