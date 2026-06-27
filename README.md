@@ -28,12 +28,13 @@ Link do Projeto: https://react-stock-six.vercel.app
   
 - Ações disponíveis por item:
   - **Ver -** Página de datelhes do item
-    
-    <img width="794" height="396" alt="detalhe-item src="https://github.com/user-attachments/assets/a4937890-3992-4799-a09f-bae35527b523" />
+
+    <img width="794" height="396" alt="detalhe-item" src="https://github.com/user-attachments/assets/7fa2d38d-7aad-4507-b660-17cf21a6df45" />
+
 
   - **Atualizar -** Editar informações do item
 
-    <img width="1157" height="325" alt="atualizar" src="https://github.com/user-attachments/assets/4f37d6bb-7a7d-4787-90bd-b509de59ca20" />
+    <img width="1157" height="325" alt="atualizar" src="https://github.com/user-attachments/assets/f96d8b30-e5cb-4b21-8faa-885772142015" />
 
   - **Excluir -** Remover item do estoque
 
